@@ -40,7 +40,7 @@ jobs:
         env:
           NEXT_TELEMETRY_DISABLED: 1
           # "/eclipse-racing" on github.io, empty once a custom domain is set in Pages settings.
-          PAGES_BASE_PATH: ${{ steps.pages.outputs.base_path }}
+          PAGES_BASE_PATH: ""
 
       - name: Upload site
         if: github.event_name != 'pull_request'
