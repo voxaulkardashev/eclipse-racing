@@ -1,5 +1,8 @@
 // Site-wide content. Bracketed values are placeholders for the team to replace.
 
+import type { StaticImageData } from "next/image";
+import cashSentinelLogo from "@/assets/sponsors/cashsentinel.png";
+
 export const site = {
   name: "Eclipse Racing",
   competition: "STEM Racing, Professional Class",
@@ -74,8 +77,16 @@ export const posts = [1, 2, 3, 4, 5, 6].map((n) => ({
 
 // Sponsor advert slots, in programme advert sizes. Empty slots say they are available.
 export const adTiers = [
-  { level: "Title partner", size: "Full page", slots: 1, span: "full" },
-  { level: "Gold", size: "Half page", slots: 2, span: "half" },
+  { level: "Principal partner", size: "Half page", slots: 2, span: "half" },
   { level: "Silver", size: "Quarter page", slots: 4, span: "quarter" },
   { level: "Supporter", size: "Eighth page", slots: 8, span: "eighth" },
 ] as const;
+
+export type AdLevel = (typeof adTiers)[number]["level"];
+
+// Signed sponsors fill their tier's slots in this order. Add a logo by dropping the
+// file in assets/sponsors/ and importing it; without one the name is set in type.
+export const sponsors: { name: string; level: AdLevel; logo?: StaticImageData }[] = [
+  { name: "CashSentinel", level: "Principal partner", logo: cashSentinelLogo },
+  { name: "Racebox", level: "Supporter" },
+];

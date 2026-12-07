@@ -951,12 +951,6 @@ a:hover {
   background: var(--sheet);
 }
 
-.ad--full {
-  grid-column: span 8;
-  min-height: 260px;
-  background: var(--spot);
-}
-
 .ad--half {
   grid-column: span 4;
   min-height: 220px;
@@ -980,12 +974,28 @@ a:hover {
   line-height: 0.95;
 }
 
-.ad--full .ad__title {
-  font-size: clamp(2.25rem, 5vw, 4rem);
-}
-
 .ad--eighth .ad__title {
   font-size: 1.0625rem;
+}
+
+/* A sold slot: the sponsor's mark sits centred in the space. */
+.ad--taken {
+  justify-content: flex-start;
+}
+
+.ad--taken .ad__title {
+  margin-top: auto;
+}
+
+.ad__logo {
+  display: block;
+  width: auto;
+  max-width: min(100%, 340px);
+  height: auto;
+  max-height: 180px;
+  margin: auto;
+  padding: 8px 0;
+  object-fit: contain;
 }
 
 .ad__meta {
@@ -999,7 +1009,6 @@ a:hover {
     grid-template-columns: repeat(4, minmax(0, 1fr));
   }
 
-  .ad--full,
   .ad--half {
     grid-column: span 4;
   }
