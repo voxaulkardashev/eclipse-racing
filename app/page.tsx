@@ -2,6 +2,7 @@ import Link from "next/link";
 import Logo from "@/components/Logo";
 import { Photo, Ph, Val } from "@/components/Placeholder";
 import { Roundel, SocialLinks, SpreadHead } from "@/components/Print";
+import Adverts from "@/components/Adverts";
 import { adTiers, car, nextRound, pages, posts, rounds, site, team, teamIntro } from "@/lib/site";
 
 export default function CoverPage() {
@@ -181,21 +182,7 @@ export default function CoverPage() {
       {/* Our partners */}
       <section className="spread container" aria-labelledby="h-partners">
         <SpreadHead id="h-partners" title="Our partners" to="/sponsors/" />
-        <div className="ads">
-          {adTiers.slice(0, 2).flatMap((t) =>
-            Array.from({ length: t.slots }, (_, i) => (
-              <div className={`ad ad--${t.span}`} data-ink={t.span === "full" ? "spot" : undefined} key={`${t.level}-${i}`}>
-                <span className="ad__meta">
-                  {t.level} · {t.size}
-                </span>
-                <span className="ad__title">This space is available</span>
-                <Link href="/sponsors/" className="ad__meta">
-                  Advertising rates
-                </Link>
-              </div>
-            )),
-          )}
-        </div>
+        <Adverts tiers={adTiers.slice(0, 2)} compact />
       </section>
     </>
   );

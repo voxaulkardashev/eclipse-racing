@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { Ph } from "@/components/Placeholder";
 import { PageHead, SpreadHead } from "@/components/Print";
+import Adverts from "@/components/Adverts";
 import { adTiers, site } from "@/lib/site";
 
 export const metadata: Metadata = { title: "Sponsors" };
@@ -15,17 +16,7 @@ export default function SponsorsPage() {
       </PageHead>
 
       <section className="container" aria-label="Sponsor adverts">
-        <div className="ads">
-          {adTiers.flatMap((t) =>
-            Array.from({ length: t.slots }, (_, i) => (
-              <div className={`ad ad--${t.span}`} data-ink={t.span === "full" ? "spot" : undefined} key={`${t.level}-${i}`}>
-                <span className="ad__meta">{t.size}</span>
-                <span className="ad__title">{t.span === "eighth" ? "Available" : "This space is available"}</span>
-                <span className="ad__meta">{t.level}</span>
-              </div>
-            )),
-          )}
-        </div>
+        <Adverts />
       </section>
 
       <section className="spread container" aria-labelledby="h-rates">
