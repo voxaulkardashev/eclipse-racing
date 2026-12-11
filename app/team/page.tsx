@@ -11,7 +11,7 @@ export default function TeamPage() {
   return (
     <>
       <PageHead href="/team/" title="Team">
-        <Ph>[Where the team is from, how you formed and what you want to achieve this season.]</Ph>
+        <Ph>[Eclipse Racing is the leading Boroughmuir High School STEM Racing team. Founded in 2026, we aim as a team to reach the national finals in the professional finals.]</Ph>
       </PageHead>
 
       <section className="container" aria-label="Team members">
