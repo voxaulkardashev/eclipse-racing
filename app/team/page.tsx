@@ -24,7 +24,7 @@ export default function TeamPage() {
                 <h2 className="entry-card__name">{m.name}</h2>
                 <p className="entry-card__role">{m.role}</p>
                 <p className="prose">
-                  <Ph>[Two sentences: what this person does on the team and what they enjoy about it.]</Ph>
+                  <Ph>As team lead, I manage the finances and the general running of the team.</Ph>
                 </p>
               </div>
             </li>
