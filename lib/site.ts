@@ -8,8 +8,8 @@ export const site = {
   competition: "STEM Racing, Professional Class",
   season: "[2026/27]",
   base: "Boroughmuir High School, Edinburgh",
-  email: "[team email]@eclipseracing.co.uk",
-  sponsorEmail: "[sponsors]@eclipseracing.co.uk",
+  email: "general@eclipseracing.co.uk",
+  sponsorEmail: "general@eclipseracing.co.uk",
   socials: [
     { label: "Instagram", href: "#" },
     { label: "TikTok", href: "#" },
@@ -55,7 +55,7 @@ export const awards = [{ title: "Sponsorship and Marketing Award", event: "2026 
 
 // The season's rounds. Bracketed values are placeholders still to be confirmed.
 export const rounds = [
-  { round: "1", event: "Scottish Regional Finals", venue: "[TBC]", date: "[TBC]", result: "[TBC]" },
+  { round: "1", event: "Scottish Regional Finals", venue: "Linlithgow Academy", date: "13/11/26", result: "12th Place" },
   { round: "2", event: "—", venue: "—", date: "—", result: "—" },
   { round: "3", event: "—", venue: "—", date: "—", result: "—" },
 ];
