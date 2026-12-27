@@ -1,9 +1,48 @@
 import type { Metadata } from "next";
 import { Photo, Ph } from "@/components/Placeholder";
 import { PageHead, Roundel, SpreadHead } from "@/components/Print";
-import { awards, team } from "@/lib/site";
+import { awards } from "@/lib/site";
 
 export const metadata: Metadata = { title: "Team" };
+
+const team = [
+  {
+    no: "01",
+    name: "Andrej Nikolic",
+    role: "Team Lead",
+    bio: "As team lead, I manage the general running of the team and keep us on track.",
+  },
+  {
+    no: "02",
+    name: "Dannier Sabir",
+    role: "Head of Engineering",
+    bio: "As head of engineering, I lead the design, CAD and testing of our car.",
+  },
+  {
+    no: "03",
+    name: "Liam Lai",
+    role: "Marketing Head",
+    bio: "As marketing head, I promote the team and grow our audience.",
+  },
+  {
+    no: "04",
+    name: "Mike Kostovos",
+    role: "Finance Head",
+    bio: "As finance head, I manage our budget and track the team's spending.",
+  },
+  {
+    no: "05",
+    name: "Nathan Hsu",
+    role: "Graphics Head",
+    bio: "As graphics head, I lead the team's brand and visual identity.",
+  },
+  {
+    no: "06",
+    name: "Sathvik Burle",
+    role: "Graphics Designer",
+    bio: "As graphics designer, I create the artwork for our portfolios and displays.",
+  },
+];
 
 const support = ["Teacher", "Industry mentor", "School", "Workshop partner"];
 
@@ -23,9 +62,7 @@ export default function TeamPage() {
               <div className="entry-card__body">
                 <h2 className="entry-card__name">{m.name}</h2>
                 <p className="entry-card__role">{m.role}</p>
-                <p className="prose">
-                  <Ph>As team lead, I manage the finances and the general running of the team.</Ph>
-                </p>
+                <p className="prose">{m.bio}</p>
               </div>
             </li>
           ))}
