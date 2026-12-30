@@ -3,7 +3,7 @@ import Logo from "@/components/Logo";
 import { Photo, Ph, Val } from "@/components/Placeholder";
 import { Roundel, SocialLinks, SpreadHead } from "@/components/Print";
 import Adverts from "@/components/Adverts";
-import { adTiers, car, nextRound, pages, posts, rounds, site, team, teamIntro } from "@/lib/site";
+import { adTiers, nextRound, pages, posts, rounds, site, team, teamIntro } from "@/lib/site";
 
 export default function CoverPage() {
   return (
@@ -100,24 +100,6 @@ export default function CoverPage() {
               {teamIntro}
             </p>
             <Photo caption="The whole team together" ratio="4 / 5" />
-          </div>
-        </div>
-      </section>
-
-      {/* Technical */}
-      <section className="spread container" aria-labelledby="h-tech">
-        <SpreadHead id="h-tech" title="Technical" to="/car/" />
-        <Photo caption="The car, side profile" ratio="21 / 9" cursor="View" />
-        <div className="cols" style={{ marginTop: 32 }}>
-          <div className="span-5">
-            <h3 className="display" style={{ fontSize: "2.5rem" }}>
-              {car.name}
-            </h3>
-          </div>
-          <div className="span-7">
-            <p className="lede">
-              {car.tagline}
-            </p>
           </div>
         </div>
       </section>

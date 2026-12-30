@@ -23,10 +23,9 @@ export const site = {
 export const pages = [
   { href: "/", label: "Cover", folio: "01", section: "Cover" },
   { href: "/team/", label: "Team", folio: "02", section: "Entry list" },
-  { href: "/car/", label: "Car", folio: "03", section: "Technical" },
-  { href: "/news/", label: "News", folio: "04", section: "Results and news" },
-  { href: "/sponsors/", label: "Sponsors", folio: "05", section: "Our partners" },
-  { href: "/contact/", label: "Contact", folio: "06", section: "Get in touch" },
+  { href: "/news/", label: "News", folio: "03", section: "Results and news" },
+  { href: "/sponsors/", label: "Sponsors", folio: "04", section: "Our partners" },
+  { href: "/contact/", label: "Contact", folio: "05", section: "Get in touch" },
 ] as const;
 
 export type PageInfo = (typeof pages)[number];
@@ -48,7 +47,6 @@ export const team = [
 export const teamIntro =
   "We are a group of 5 S4 students in the Eclipse STEM Racing team based in Boroughmuir High School, Edinburgh. Having won the Sponsorship and Marketing Award in the Scottish Regional Finals in Linlithgow, we seek to make a comeback next year.";
 
-export const car = { name: "Corona", tagline: "The halo of light around the dark" };
 
 // Awards won, newest first. Shown on the Team page.
 export const awards = [{ title: "Sponsorship and Marketing Award", event: "2026 Scottish Regional Finals, All Classes" }];

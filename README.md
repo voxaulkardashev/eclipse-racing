@@ -12,9 +12,8 @@ The site is designed as the team's **race-day programme**: a black cover with th
 
 | Route | Contents |
 |---|---|
-| `/` | Cover (next round, contents), entry list, technical, timetable, results and news, adverts |
+| `/` | Cover (next round, contents), entry list, timetable, results and news, adverts |
 | `/team/` | Entry list with race numbers, how we work, pit crew |
-| `/car/` | Profile with keyed parts, specification, design notes, gallery |
 | `/sponsors/` | Adverts in programme sizes, advertising rates |
 | `/news/` | Results table, bulletins |
 | `/contact/` | Contact details, message form (not connected yet) |
