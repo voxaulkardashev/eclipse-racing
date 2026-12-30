@@ -2,7 +2,7 @@
 version: 1
 slug: "app-page-tsx"
 primary_target: "app/page.tsx"
-related_targets: ["app/team/page.tsx","app/car/page.tsx","app/sponsors/page.tsx","app/news/page.tsx","app/contact/page.tsx"]
+related_targets: ["app/team/page.tsx","app/sponsors/page.tsx","app/news/page.tsx","app/contact/page.tsx"]
 ---
 
 # Surface: Eclipse Racing website (Home and all pages)
